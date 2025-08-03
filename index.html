@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventSphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌐 EventSphere</h1>
+    <p>Create. Share. Remember.</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Create a New Event</h2>
+      <form id="eventForm">
+        <input type="text" id="title" placeholder="Event Title" required />
+        <textarea id="story" placeholder="Event Description / Story" required></textarea>
+        <input type="date" id="date" required />
+        <input type="file" id="image" accept="image/*" />
+        <button type="submit" id="submitBtn">Add Event</button>
+      </form>
+    </section>
+
+    <section class="events-section">
+      <h2>Your Events</h2>
+      <div id="timeline" class="card-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
